@@ -1,0 +1,13 @@
+{
+  "validation_auc": 0.7448512659466033,
+  "validation_accuracy": 0.82225,
+  "cv_best_auc_on_subset": 0.6994143159476497,
+  "best_params": {
+    "learning_rate": 0.06134912042953665,
+    "max_depth": 9,
+    "n_estimators": 83,
+    "subsample": 0.816167006911748,
+    "colsample_bytree": 0.5102418063956163,
+    "min_child_weight": 2
+  }
+}
